@@ -71,6 +71,7 @@ video.troca{opacity:.35}
 .btn-a:focus-visible,.btn-p:focus-visible,.btn-s:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 /* reduzir movimento: tudo vira opacidade de 80 ms, sem deslocamento */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:opacity var(--dur-1) linear !important;transform:none !important;scroll-behavior:auto !important}.js .rv{opacity:1}}
+@media (max-width:520px){.numeros{grid-template-columns:1fr !important}}
 </style>
 </head>
 <body>
@@ -96,23 +97,12 @@ video.troca{opacity:.35}
       <a class="btn-p" href="https://wa.me/5521993242710?text=Ol%C3%A1%2C%20quero%20pedir%20um%20diagn%C3%B3stico." style="font-family: Geist, sans-serif; font-size: 16px; font-weight: 500; text-decoration: none; background: #C43E20; color: #F5F0E6; border-radius: 6px; padding: 0 24px; height: 52px; display: inline-flex; align-items: center">Pedir um diagnóstico no WhatsApp</a>
       <a class="btn-s" href="#planos" style="font-family: Geist, sans-serif; font-size: 16px; font-weight: 500; text-decoration: none; border: 1px solid #1B1A17; border-radius: 6px; padding: 0 24px; height: 52px; box-sizing: border-box; display: inline-flex; align-items: center">Ver os planos</a>
     </div>
-    <p style="margin: 0; font-size: 14px; color: #5C574E">Conversa de 20 minutos. Você sai com o mapa do seu funil.</p>
   </div>
   <div style="flex: 1.35 1 520px; min-width: 0">
     <div class="bleed" style="background: #1B1A17; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 0 rgba(27, 26, 23, 0.06), 0 30px 60px -20px rgba(27, 26, 23, 0.35), 0 60px 120px -40px rgba(27, 26, 23, 0.25)">
       <video class="v-h" data-cena="1" src="assets/video/cena1-h.mp4" poster="assets/video/cena1-h-fim.jpg" muted loop playsinline preload="none" aria-label="Cena do CRM: a mensagem do anúncio chega, a IA responde e agenda, o cartão cai no funil e o número sobe" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #1B1A17"></video>
       <video class="v-v" data-cena="1v" src="assets/video/cena1-v.mp4" poster="assets/video/cena1-v-fim.jpg" muted loop playsinline preload="none" aria-label="Cena do CRM: do anúncio à venda" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1B1A17"></video>
     </div>
-  </div>
-</section>
-
-<section class="sec" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 0 64px 112px; display: flex; flex-direction: column; gap: 28px">
-  <span style="font-family: Geist, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: #5C574E">DE ONDE VEM A TEKTON</span>
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 32px">
-    <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 52px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap">9 <span style="font-size: 24px; letter-spacing: -0.02em">anos</span></span><span style="font-size: 15px; line-height: 1.5; color: #5C574E; max-width: 24em">de marketing digital e operação comercial</span></div>
-    <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 52px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap"><span style="font-size: 24px; letter-spacing: -0.02em">R$</span> 400 <span style="font-size: 24px; letter-spacing: -0.02em">mil</span></span><span style="font-size: 15px; line-height: 1.5; color: #5C574E; max-width: 24em">por semana em anúncio, no maior funil já operado</span></div>
-    <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 52px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap"><span style="font-size: 24px; letter-spacing: -0.02em">R$</span> 30 <span style="font-size: 24px; letter-spacing: -0.02em">milhões</span></span><span style="font-size: 15px; line-height: 1.5; color: #5C574E; max-width: 24em">por ano faturava a empresa em que o fundador foi o número dois</span></div>
-    <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 52px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap">200 → 450 <span style="font-size: 24px; letter-spacing: -0.02em">mil</span></span><span style="font-size: 15px; line-height: 1.5; color: #5C574E; max-width: 24em">reais por mês em 15 meses, na receita de um time de expansão</span></div>
   </div>
 </section>
 
@@ -400,6 +390,12 @@ video.troca{opacity:.35}
     <h2 class="h2" style="margin: 0; font-family: Geist, sans-serif; font-weight: 600; font-size: 48px; line-height: 1.04; letter-spacing: -0.03em">Tom Carvalho</h2>
     <p style="margin: 0; font-size: 18px; line-height: 1.65">Trabalho com marketing digital há mais de nove anos. Fui o número dois do fundador de uma empresa de infoprodutos que faturava R$ 30 milhões por ano, onde operei funil com até R$ 400 mil por semana em anúncio. Depois coordenei marketing, expansão e tecnologia de uma rede de franquias, e a receita do time de expansão foi de R$ 200 mil para R$ 450 mil por mês em 15 meses.</p>
     <p style="margin: 0; font-size: 18px; line-height: 1.65">Hoje eu mesmo construo o que a Tekton entrega: o CRM, os agentes de IA e as automações. É por isso que a agência é pequena e o sistema é grande.</p>
+    <div class="numeros" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin-top: 16px">
+      <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 40px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap">9 <span style="font-size: 19px; letter-spacing: -0.02em">anos</span></span><span style="font-size: 14px; line-height: 1.5; color: #5C574E; max-width: 22em">de marketing digital e operação comercial</span></div>
+      <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 40px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap"><span style="font-size: 19px; letter-spacing: -0.02em">R$</span> 400 <span style="font-size: 19px; letter-spacing: -0.02em">mil</span></span><span style="font-size: 14px; line-height: 1.5; color: #5C574E; max-width: 22em">por semana em anúncio, no maior funil já operado</span></div>
+      <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 40px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap"><span style="font-size: 19px; letter-spacing: -0.02em">R$</span> 30 <span style="font-size: 19px; letter-spacing: -0.02em">milhões</span></span><span style="font-size: 14px; line-height: 1.5; color: #5C574E; max-width: 22em">por ano faturava a empresa em que o fundador foi o número dois</span></div>
+      <div style="border-top: 1px solid #1B1A17; padding-top: 16px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Geist, sans-serif; font-weight: 600; font-size: 40px; line-height: 0.95; letter-spacing: -0.04em; white-space: nowrap">200 → 450 <span style="font-size: 19px; letter-spacing: -0.02em">mil</span></span><span style="font-size: 14px; line-height: 1.5; color: #5C574E; max-width: 22em">reais por mês em 15 meses, na receita de um time de expansão</span></div>
+    </div>
   </div>
 </section>
 
